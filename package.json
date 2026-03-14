@@ -1,0 +1,27 @@
+{
+  "name": "@striderlabs/mcp-aldi",
+  "version": "1.0.0",
+  "description": "MCP connector for Aldi grocery",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-aldi": "dist/index.js"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --outfile=dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "keywords": ["mcp", "aldi", "grocery", "model-context-protocol"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
